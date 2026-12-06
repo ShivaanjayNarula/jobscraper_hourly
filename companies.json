@@ -121713,5 +121713,54 @@
     "source": "discovered",
     "token": "civilgrid",
     "lastIndiaAt": "2026-12-06T13:01:45.576Z"
+  },
+  {
+    "name": "Elveo",
+    "ats": "ashby",
+    "token": "Elveo",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "hyphenate",
+    "ats": "ashby",
+    "token": "hyphenate",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "mistral.ai",
+    "ats": "ashby",
+    "token": "mistral.ai",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "PAVOI",
+    "ats": "ashby",
+    "token": "PAVOI",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "SASH",
+    "ats": "ashby",
+    "token": "SASH",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Scale%20Army%20Careers",
+    "ats": "ashby",
+    "token": "Scale%20Army%20Careers",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "verahealth",
+    "ats": "ashby",
+    "token": "verahealth",
+    "industry": "tech",
+    "source": "discovered"
   }
 ]
