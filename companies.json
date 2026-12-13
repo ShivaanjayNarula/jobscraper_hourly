@@ -121658,5 +121658,2662 @@
     "source": "discovered",
     "token": "civilgrid",
     "lastIndiaAt": "2026-12-13T16:10:03.680Z"
+  },
+  {
+    "name": "Augment",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "go-augment"
+  },
+  {
+    "name": "Alliance US",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "allianceus"
+  },
+  {
+    "name": "Agave",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "agave"
+  },
+  {
+    "name": "Monument Software, Inc.",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "monumentsoftwareinc"
+  },
+  {
+    "name": "Aquia",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "aquia"
+  },
+  {
+    "name": "BADILI",
+    "ats": "keka",
+    "token": "badiliold",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Banza",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "banza"
+  },
+  {
+    "name": "Bestzyme",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "bestzyme"
+  },
+  {
+    "name": "BlastPoint",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "blastpoint"
+  },
+  {
+    "name": "BrainPOP",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "brainpop"
+  },
+  {
+    "name": "Burns Engineering, Inc.",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "burnsengineeringinc"
+  },
+  {
+    "name": "CancerNavigator",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "cancernavigator"
+  },
+  {
+    "name": "DLP Capital",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "dlpcapital"
+  },
+  {
+    "name": "Doxim",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "doxim"
+  },
+  {
+    "name": "Dropzone AI",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "dropzoneai"
+  },
+  {
+    "name": "Element Critical",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "elementcritical"
+  },
+  {
+    "name": "Burjline Builders",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "abdulrauf1-1741255834"
+  },
+  {
+    "name": "Express Flooring",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "expressflooring"
+  },
+  {
+    "name": "Travelex",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "travelex",
+    "host": "wd107",
+    "site": "TravelexCareers"
+  },
+  {
+    "name": "EZTexting",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "eztexting"
+  },
+  {
+    "name": "Illumia, LLC",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "illumiallc"
+  },
+  {
+    "name": "Jencap",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jencapinc"
+  },
+  {
+    "name": "Lone Star Circle of Care",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "lonestarcircleofcare"
+  },
+  {
+    "name": "Moss Consulting",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "mossconsulting"
+  },
+  {
+    "name": "Upcurve Consumer Technologies Private Limited",
+    "ats": "keka",
+    "token": "udchalo",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Kinetic Systems",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "kineticsystems"
+  },
+  {
+    "name": "360 DC Group",
+    "ats": "keka",
+    "token": "360degreecloud",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Otto International",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "ottoint",
+    "host": "wd116",
+    "site": "careers"
+  },
+  {
+    "name": "8 Views",
+    "ats": "keka",
+    "token": "8views",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "MatX",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "matx"
+  },
+  {
+    "name": "21K School",
+    "ats": "keka",
+    "token": "21kschool",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Rhymetec",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "rhymetec"
+  },
+  {
+    "name": "Specialty Dental Brands",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "specialtydentalbrands"
+  },
+  {
+    "name": "Stratevi",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "stratevi"
+  },
+  {
+    "name": "A Hiring Group",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "a-hiringgroup"
+  },
+  {
+    "name": "Tenable, Inc.",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "tenableinc"
+  },
+  {
+    "name": "Dezy",
+    "ats": "keka",
+    "token": "abitainnovation",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Admaren Tech Private Limited",
+    "ats": "keka",
+    "token": "admaren",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Tiefenbacher Laboratories Pvt. Ltd.",
+    "ats": "keka",
+    "token": "aet",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "AHAM Housing Finance",
+    "ats": "keka",
+    "token": "ahamhousing",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Plenful",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "plenful"
+  },
+  {
+    "name": "Vumedi Inc.",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "vumedi"
+  },
+  {
+    "name": "Willamette Dental",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "willamettedentalgroup"
+  },
+  {
+    "name": "AKAIKE TECHNOLOGIES",
+    "ats": "keka",
+    "token": "akaike",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Anand Systems India",
+    "ats": "keka",
+    "token": "anand",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Amantya Technologies",
+    "ats": "keka",
+    "token": "amantya",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Reactive Markets",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "reactivemarkets"
+  },
+  {
+    "name": "Reprise Financial",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "reprise%20financial"
+  },
+  {
+    "name": "Algoworks Technologies Private Limited",
+    "ats": "keka",
+    "token": "algoworks",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "ARHA MEDIA & BROADCASTING PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "arhamedia",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Sift Stack, Inc.",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "siftstack"
+  },
+  {
+    "name": "Aska Group",
+    "ats": "keka",
+    "token": "askagroup",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Verdantas - India",
+    "ats": "keka",
+    "token": "asec",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "AURUM PROPTECH LIMITED",
+    "ats": "keka",
+    "token": "aurum1",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Talentopia",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "talentopia"
+  },
+  {
+    "name": "AVK VALVES INDIA PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "avkindia",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Bacancy Services Private Limited",
+    "ats": "keka",
+    "token": "bacancy",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "BASILIC FLY STUDIO LIMITED",
+    "ats": "keka",
+    "token": "basilicflystudio",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Valid",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "valid"
+  },
+  {
+    "name": "Vega",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "vegatech"
+  },
+  {
+    "name": "Vinci",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "vinci"
+  },
+  {
+    "name": "Benison Technologies Pvt. Ltd.",
+    "ats": "keka",
+    "token": "benison",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Fulcrum",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "with-fulcrum"
+  },
+  {
+    "name": "Bold & Beyond",
+    "ats": "keka",
+    "token": "boldandbeyond",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "BlitzenX Solutions",
+    "ats": "keka",
+    "token": "blitzenx",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Bosswallah Technologies Private Limited",
+    "ats": "keka",
+    "token": "bosswallah",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Carazo Enterprise SL",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "carazo-enterprise-sl"
+  },
+  {
+    "name": "CANOPUS-GBS",
+    "ats": "keka",
+    "token": "canopusgbs",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "PeakMetrics",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "peakmetrics"
+  },
+  {
+    "name": "BrandStory Digital",
+    "ats": "keka",
+    "token": "brandstory",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "BYLD GROUP",
+    "ats": "keka",
+    "token": "byld",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Channel Factory",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "channel-factory"
+  },
+  {
+    "name": "CLARANET INDIA",
+    "ats": "keka",
+    "token": "claranet",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "CCPL",
+    "ats": "keka",
+    "token": "colorshine",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Group Bayport",
+    "ats": "keka",
+    "token": "caterpillar",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Vals AI",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "vals-ai"
+  },
+  {
+    "name": "Communication Crafts",
+    "ats": "keka",
+    "token": "communicationcrafts",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Veezu",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "veezu"
+  },
+  {
+    "name": "WJB",
+    "ats": "ashby",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "wjb"
+  },
+  {
+    "name": "DESHPANDE FOUNDATION",
+    "ats": "keka",
+    "token": "deshpandefoundation",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "DESIGNNBUY WEBTOPRINT PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "designnbuy",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Difinity Digital LLP",
+    "ats": "keka",
+    "token": "difinitydigital",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Comprinno Technologies Pvt.Ltd",
+    "ats": "keka",
+    "token": "comprinno",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Climate Catalyst",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "climate-catalyst-1"
+  },
+  {
+    "name": "Finanshels",
+    "ats": "keka",
+    "token": "dropxcelllp",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "EC-Council",
+    "ats": "keka",
+    "token": "eccouncil",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "COGNNA",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "cognna"
+  },
+  {
+    "name": "doola",
+    "ats": "lever",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "doola"
+  },
+  {
+    "name": "Ethinos Digital Marketing Pvt Ltd",
+    "ats": "keka",
+    "token": "ethinos",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "EUROTEK ENVIRONMENTAL PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "eurotek",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "E TO E TRANSPORTATION INFRASTRUCTURE LIMITED",
+    "ats": "keka",
+    "token": "etoe",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "IROV",
+    "ats": "keka",
+    "token": "eyerov",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "FARMWISEAI PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "faihrms",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "FINACPLUS GLOBAL SERVICES PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "finacplus",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "FDM DIGITAL SOLUTIONS",
+    "ats": "keka",
+    "token": "fairdealmarket",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "FoundingMinds Software Private Limited",
+    "ats": "keka",
+    "token": "foundingminds",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Numera",
+    "ats": "keka",
+    "token": "gcfo",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Founderlink Technologies Pvt.Ltd",
+    "ats": "keka",
+    "token": "founderlink",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "HAMLY BUSINESS SOLUTIONS INDIA PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "hamlybusinesssolution",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Homesfy Realty Limited",
+    "ats": "keka",
+    "token": "homesfy",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Integrity Healthcare Solutions Private Limited",
+    "ats": "keka",
+    "token": "iglobalservices",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "CREDILITY",
+    "ats": "keka",
+    "token": "ixltech",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Insure Pro 2.0",
+    "ats": "keka",
+    "token": "insurepro",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "KARMACPA SERVICES LLP",
+    "ats": "keka",
+    "token": "karmacpa",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Kalki Fashion",
+    "ats": "keka",
+    "token": "kalkifashion",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Kinetic Green",
+    "ats": "keka",
+    "token": "kineticgreen",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Ken Research Private Limited",
+    "ats": "keka",
+    "token": "kenresearch",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Kuberox Technologies Pvt Ltd",
+    "ats": "keka",
+    "token": "kuberox",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Kinsfolk",
+    "ats": "keka",
+    "token": "kinsfolk",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Kwick Living",
+    "ats": "keka",
+    "token": "kwickliving",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "LETITBEX AI TECH SOLUTIONS",
+    "ats": "keka",
+    "token": "letitbexai",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Lime Learn Eduserv Pvt. Ltd",
+    "ats": "keka",
+    "token": "limelearneduserv",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "LOGICHIVE SOLUTIONS",
+    "ats": "keka",
+    "token": "logichive",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "MasterBorn",
+    "ats": "lever",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "masterborn-2"
+  },
+  {
+    "name": "Magenta EV Solutions Pvt. Ltd.",
+    "ats": "keka",
+    "token": "magentamobility",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "LR Energy",
+    "ats": "keka",
+    "token": "lrenergy",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Malpani Group!",
+    "ats": "keka",
+    "token": "malpani",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Masscom",
+    "ats": "keka",
+    "token": "masscomcorp",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "MAIA",
+    "ats": "keka",
+    "token": "maiaestates",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "MANGO FINANCIAL ADVISORS",
+    "ats": "keka",
+    "token": "mangoadvisors",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Metaplore Solutions",
+    "ats": "keka",
+    "token": "metaplore",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "MindRuby Technologies LLP",
+    "ats": "keka",
+    "token": "mindruby",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "MN World Enterprise Private Limited",
+    "ats": "keka",
+    "token": "mnworld",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Minor International",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "minor",
+    "host": "wd102",
+    "site": "Careers"
+  },
+  {
+    "name": "Metayb Private Limited",
+    "ats": "keka",
+    "token": "metayb",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Careers Nasscom Foundation",
+    "ats": "keka",
+    "token": "nasscomfoundation",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "MS Clinical Research Pvt Ltd",
+    "ats": "keka",
+    "token": "msclinical",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Navia",
+    "ats": "keka",
+    "token": "naviamarkets",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Piramal Pharma",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "piramalpharma",
+    "host": "wd102",
+    "site": "PIRAMAL_EXTERNAL_CAREERS"
+  },
+  {
+    "name": "Nija Tech",
+    "ats": "keka",
+    "token": "nijatech",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "NYU SOFT SOLUTIONS LLP",
+    "ats": "keka",
+    "token": "nyusoft",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Nemetschek India",
+    "ats": "keka",
+    "token": "nemetschek",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Okulo Aerospace",
+    "ats": "keka",
+    "token": "okulo",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "OSWAAL BOOKS",
+    "ats": "keka",
+    "token": "oswaalbooks",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "OMNIREACH SOFTWARE PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "omnireach",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "PCPL",
+    "ats": "keka",
+    "token": "paritycube",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Paramount Computer Systems",
+    "ats": "keka",
+    "token": "paramountassure",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "PIMA CONTROLS",
+    "ats": "keka",
+    "token": "pima",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "P G BHAGWAT LLP",
+    "ats": "keka",
+    "token": "pgbhagwatca",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "PRIDE GROUP",
+    "ats": "keka",
+    "token": "pridegroup",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Americana Global",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "fa-eucb-saasfaprod1",
+    "host": "fa.ocs",
+    "siteNumber": "CX_3002"
+  },
+  {
+    "name": "Praper Media",
+    "ats": "keka",
+    "token": "prapermedia",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Protectol Health",
+    "ats": "keka",
+    "token": "protectol",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Praxian Global Private Limited",
+    "ats": "keka",
+    "token": "praxian",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Prismforce Private Limited",
+    "ats": "keka",
+    "token": "prismforce",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "QLC India",
+    "ats": "keka",
+    "token": "qlcindia",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Purple Corp",
+    "ats": "keka",
+    "token": "purplecorp",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "RED ELK",
+    "ats": "keka",
+    "token": "redelk",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "RackBank Datacenters",
+    "ats": "keka",
+    "token": "rackbank",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Normet",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "normet",
+    "host": "wd502",
+    "site": "NormetCareers"
+  },
+  {
+    "name": "Puretech Digital",
+    "ats": "keka",
+    "token": "puretech",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Revspot",
+    "ats": "keka",
+    "token": "revspottechnologiesprivatelimited",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "AMETEK",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.ametek.com"
+  },
+  {
+    "name": "RCBPL",
+    "ats": "keka",
+    "token": "resolute",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "सादा / SAADAA",
+    "ats": "keka",
+    "token": "saadaa",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Reward360 Global Services Private Limited",
+    "ats": "keka",
+    "token": "reward360",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Rosetta Hospitality",
+    "ats": "keka",
+    "token": "rosetta",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Sage IT",
+    "ats": "keka",
+    "token": "sageit",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "DeepX",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "deepx"
+  },
+  {
+    "name": "SEAD ADVERTISING PVT LTD",
+    "ats": "keka",
+    "token": "seadadvertising",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Samtel Avionics",
+    "ats": "keka",
+    "token": "samtel",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Conversive (Formerly SMS Magic)",
+    "ats": "keka",
+    "token": "screenmagic",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Out comes Operating",
+    "ats": "keka",
+    "token": "salesdemo",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Shri lakshmi Steel Suppliers",
+    "ats": "keka",
+    "token": "slss",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Silicon Signals",
+    "ats": "keka",
+    "token": "siliconsignals",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "SHAKTI PUMPS (INDIA) LIMITED",
+    "ats": "keka",
+    "token": "shaktipumps",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Brandix",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.brandix.com"
+  },
+  {
+    "name": "bioMérieux",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "site-3ws21a.biomerieux.com"
+  },
+  {
+    "name": "SUCHI SEMICON PVT LTD.",
+    "ats": "keka",
+    "token": "suchisemicon",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Sol's ARC",
+    "ats": "keka",
+    "token": "solsarc",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Successive Technologies Pvt. Ltd.",
+    "ats": "keka",
+    "token": "successivesoftware",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Celeros Flow Technology",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.celerosft.com"
+  },
+  {
+    "name": "Speed Engineering Solutions",
+    "ats": "keka",
+    "token": "speed",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Superops Technologies Private Limited",
+    "ats": "keka",
+    "token": "superops",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "COFCO International",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.cofcointernational.com"
+  },
+  {
+    "name": "Vyapar TaxOne",
+    "ats": "keka",
+    "token": "suvit",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Sureify Labs",
+    "ats": "keka",
+    "token": "sureify",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Element Solutions",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.elementsolutionsinc.com"
+  },
+  {
+    "name": "Super Tribe",
+    "ats": "keka",
+    "token": "supertribe",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Target Publications",
+    "ats": "keka",
+    "token": "targetpublications",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "TDF Diamonds & Gold",
+    "ats": "keka",
+    "token": "tdf",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Etex",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.etexgroup.com"
+  },
+  {
+    "name": "Elior North America",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.elior-na.com"
+  },
+  {
+    "name": "THRIWE CONSULTING PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "thriwe",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "TRANSFORM Solutions",
+    "ats": "keka",
+    "token": "transform",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Fortuna Entertainment Group",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.feg.eu"
+  },
+  {
+    "name": "Broadway",
+    "ats": "keka",
+    "token": "think9",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Tejraj Group",
+    "ats": "keka",
+    "token": "tejrajgroup",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "TREELIFE VENTURES SERVICES PRIVATE LIMITED",
+    "ats": "keka",
+    "token": "treelifeventures",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "TRINITY TOUCH PVT LTD",
+    "ats": "keka",
+    "token": "trinitytouch",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Fives",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "career.fivesgroup.com"
+  },
+  {
+    "name": "Intellihealth Solutions Pvt. Ltd",
+    "ats": "keka",
+    "token": "truemeds",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "UNICOMMERCE ESOLUTIONS LIMITED",
+    "ats": "keka",
+    "token": "unicommerce",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "UNIFIED GLOBALTECH",
+    "ats": "keka",
+    "token": "unified",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Ugaoo Agritech Pvt Ltd",
+    "ats": "keka",
+    "token": "ugaoo",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Uravu Labs",
+    "ats": "keka",
+    "token": "uravulabs",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Vashi Integrated",
+    "ats": "keka",
+    "token": "vashi",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Vizen Life Sciences",
+    "ats": "keka",
+    "token": "vizenlifesciences",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "IBA",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.iba-worldwide.com"
+  },
+  {
+    "name": "HR Path",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.hr-path.com"
+  },
+  {
+    "name": "VivaConnect",
+    "ats": "keka",
+    "token": "viva",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Wishtree Technologies",
+    "ats": "keka",
+    "token": "wishtreetech",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "VIDYA WIRES LIMITED",
+    "ats": "keka",
+    "token": "vidyawires",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "WebEngage",
+    "ats": "keka",
+    "token": "webklipper",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "YASH GROUP OF INDUSTRIES",
+    "ats": "keka",
+    "token": "yashindustries",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "keychain",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "keychain"
+  },
+  {
+    "name": "lookout",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "lookout"
+  },
+  {
+    "name": "Stability AI",
+    "ats": "greenhouse",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "stabilityai"
+  },
+  {
+    "name": "NEC Corporation",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.nec.com"
+  },
+  {
+    "name": "Newell Brands",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.newellbrands.com"
+  },
+  {
+    "name": "Whistleexpresscarwash",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "whistleexpresscarwash",
+    "host": "wd108",
+    "site": "Take_5"
+  },
+  {
+    "name": "NTT DATA Business Solutions",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.nttdata-solutions.com"
+  },
+  {
+    "name": "RINA",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.rina.org"
+  },
+  {
+    "name": "Reckitt",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.reckitt.com"
+  },
+  {
+    "name": "Sun Pharma",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.sunpharma.com"
+  },
+  {
+    "name": "ArisGlobal Careers | Join a Global Team to Advance Life Sciences",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.arisglobal.com"
+  },
+  {
+    "name": "Commonpoint",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "commonpointqueens",
+    "host": "wd12",
+    "site": "cpq"
+  },
+  {
+    "name": "CRIF",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.crif.com"
+  },
+  {
+    "name": "Maleda Tech",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "maleda-tech"
+  },
+  {
+    "name": "Mapon",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "mapon"
+  },
+  {
+    "name": "Emcure Group of Companies",
+    "ats": "darwinbox",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "emcure"
+  },
+  {
+    "name": "Job at SAVIC Technologies",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.savictech.com"
+  },
+  {
+    "name": "Xtium",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "atsg",
+    "host": "wd108",
+    "site": "XTIUMCareers"
+  },
+  {
+    "name": "Uno Minda Group",
+    "ats": "darwinbox",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "inspire-unominda"
+  },
+  {
+    "name": "Tractor Supply Company",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "www.tractorsupply.careers"
+  },
+  {
+    "name": "Cypress Global Services, Inc",
+    "ats": "smartrecruiters",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "CypressGlobalServicesInc"
+  },
+  {
+    "name": "Zurich Insurance",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "www.careers.zurich.com"
+  },
+  {
+    "name": "Sola Wood Flowers",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "sola-wood-flowers"
+  },
+  {
+    "name": "Stake",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "stake"
+  },
+  {
+    "name": "Ambu A/S",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.ambu.com"
+  },
+  {
+    "name": "VALD",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "vald"
+  },
+  {
+    "name": "EWOR GmbH",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "eworgmbh"
+  },
+  {
+    "name": "World Renew",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "world-renew"
+  },
+  {
+    "name": "John Deere",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.deere.com"
+  },
+  {
+    "name": "Byndr",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "byndr"
+  },
+  {
+    "name": "Foodtel",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "foodtel"
+  },
+  {
+    "name": "ChangeFolio",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "changefolio"
+  },
+  {
+    "name": "Coherence OS",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "coherence-os-inc"
+  },
+  {
+    "name": "Puig",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.puig.com"
+  },
+  {
+    "name": "ESP Group",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "esp-group"
+  },
+  {
+    "name": "EULER",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "euler"
+  },
+  {
+    "name": "Falkonry",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "falkonry"
+  },
+  {
+    "name": "Plante Moran (Opportunity)",
+    "ats": "workday",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "plantemoran",
+    "host": "wd1",
+    "site": "opportunity"
+  },
+  {
+    "name": "GFI Team Ikigai",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "gfi-team-ikigai"
+  },
+  {
+    "name": "GSD Staffing",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "gsd-staffing"
+  },
+  {
+    "name": "Infogravity",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "infogravity"
+  },
+  {
+    "name": "Intellistocks",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "intellistocks"
+  },
+  {
+    "name": "Lever Foundation",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "lever-foundation"
+  },
+  {
+    "name": "Marlabs",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "marlabs"
+  },
+  {
+    "name": "Netpoleon",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "netpoleon-nssg"
+  },
+  {
+    "name": "Reliant Mission",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "pathways"
+  },
+  {
+    "name": "Peerboard",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "peerboard"
+  },
+  {
+    "name": "EWOR GmbH",
+    "ats": "recruitee",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "eworgmbh"
+  },
+  {
+    "name": "Reach Digital",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "reach-digital"
+  },
+  {
+    "name": "RenewCO₂",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "renewco2"
+  },
+  {
+    "name": "Univers",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "univers"
+  },
+  {
+    "name": "Huber + Suhner AG",
+    "ats": "smartrecruiters",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "HuberSuhnerAG"
+  },
+  {
+    "name": "VIVAVIS AG",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "karriere.vivavis.com"
+  },
+  {
+    "name": "VIMworld",
+    "ats": "breezy",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "vimworld"
+  },
+  {
+    "name": "MANN+HUMMEL",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.mann-hummel.com"
+  },
+  {
+    "name": "Nemak",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.nemak.com"
+  },
+  {
+    "name": "PCL",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.pcl.com"
+  },
+  {
+    "name": "Careers at Zespri",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.zespri.com"
+  },
+  {
+    "name": "ALTANA Job Portal",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.altana.com"
+  },
+  {
+    "name": "Jobs In. Fitness",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobsinfitness"
+  },
+  {
+    "name": "Gestamp - Jobs",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.gestamp.com"
+  },
+  {
+    "name": "Infiniti Retail Ltd",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "fa-eryk-saasfaprod1",
+    "host": "fa.ocs",
+    "siteNumber": "CX_1001"
+  },
+  {
+    "name": "Careers at SABIC",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.sabic.com"
+  },
+  {
+    "name": "Your job at the Volkswagen Group",
+    "ats": "successfactors",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.volkswagen-group.com"
+  },
+  {
+    "name": "Birkenstock",
+    "ats": "phenom",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.birkenstock-group.com"
+  },
+  {
+    "name": "Liquidity Services",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "ebwi",
+    "host": "fa.us2",
+    "siteNumber": "careers"
+  },
+  {
+    "name": "LivaNova",
+    "ats": "phenom",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.livanova.com"
+  },
+  {
+    "name": "Phenom",
+    "ats": "phenom",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.phenom.com"
+  },
+  {
+    "name": "QBE",
+    "ats": "phenom",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.qbe.com"
+  },
+  {
+    "name": "The Nature Conservancy",
+    "ats": "phenom",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.tnc.org"
+  },
+  {
+    "name": "Knauf Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "knaufgroup"
+  },
+  {
+    "name": "Bechtel",
+    "ats": "phenom",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "jobs.bechtel.com"
+  },
+  {
+    "name": "Trinzic",
+    "ats": "phenom",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers.trinzic.com"
+  },
+  {
+    "name": "Autodesk",
+    "ats": "eightfold",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "autodesk.eightfold.ai",
+    "site": "autodesk.com"
+  },
+  {
+    "name": "STMicroelectronics",
+    "ats": "eightfold",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "stmicroelectronics.eightfold.ai",
+    "site": "stmicroelectronics.com"
+  },
+  {
+    "name": "Agenus Inc.",
+    "ats": "taleo",
+    "token": "AGENINC",
+    "industry": "tech",
+    "source": "discovered"
+  },
+  {
+    "name": "Analogic",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "ANA1003ALOG",
+    "site": "a4de26ba-aa2d-4502-9d0f-577ea07dc7ca"
+  },
+  {
+    "name": "Peloton",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "edjd",
+    "host": "fa.us2",
+    "siteNumber": "CX"
+  },
+  {
+    "name": "CCL",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "CEN1006CREAT",
+    "site": "9ac7d5c8-232c-47ea-94cf-ab55ecf7fe02"
+  },
+  {
+    "name": "CIBT",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "CIB1001CBTHO",
+    "site": "651e26e3-d67c-4622-8ee3-62b19eab9aa9"
+  },
+  {
+    "name": "Crane Authentication",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "OPS1000OPSEC",
+    "site": "13a46332-5623-4cb6-8cc9-14dd28e1d2b6"
+  },
+  {
+    "name": "InvestCloud",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "TEG1001TEGR",
+    "site": "ad4204e8-c7f7-47f1-8177-c9f64730dccc"
+  },
+  {
+    "name": "Fairphone",
+    "ats": "personio",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "fairphone"
+  },
+  {
+    "name": "Michelman",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "MIC1013MCHL",
+    "site": "e6fda906-f821-4bc6-965f-c5dc30024c57"
+  },
+  {
+    "name": "Kooner Fleet Management Solutions",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "kooner-fleet-management-solutions"
+  },
+  {
+    "name": "Outseer",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "RSA1000RSAS",
+    "site": "1a65d5d3-5d84-41a1-bd8a-0199b4a5a712"
+  },
+  {
+    "name": "Learnlight",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "learnlight"
+  },
+  {
+    "name": "Rainforest Alliance",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "RAI1015FORES",
+    "site": "7a1c3d86-f0fa-4e0e-a501-dcfedd4f7d8c"
+  },
+  {
+    "name": "SAS",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "ideas-sas.icims.com"
+  },
+  {
+    "name": "SAS",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "ideasglobal-sas.icims.com"
+  },
+  {
+    "name": "TechnoServe",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "TEC1006TESER",
+    "site": "5f6e9fd5-36a6-4694-92a8-e28d3d2675c2"
+  },
+  {
+    "name": "Trimont",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "TRI1039TRES",
+    "site": "551314d5-926b-4475-808f-39d0e0248aed"
+  },
+  {
+    "name": "USP",
+    "ats": "ukg",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "UNI1066",
+    "site": "7edcf3b7-2288-c99a-0ece-44b0a1e5cfe9"
+  },
+  {
+    "name": "North Star Network",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "northstarnetwork-1711439398"
+  },
+  {
+    "name": "PERCEPTIO S.A.S",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "perceptio"
+  },
+  {
+    "name": "QC",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "fa-eooa-saasfaprod1",
+    "host": "fa.ocs",
+    "siteNumber": "CX_1"
+  },
+  {
+    "name": "Preferred by Nature",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "preferredbynature-1671527207"
+  },
+  {
+    "name": "Electrolux Professional",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "fa-ewoz-saasfaprod1",
+    "host": "fa.ocs",
+    "siteNumber": "CX_1"
+  },
+  {
+    "name": "LogixHealth",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "fa-exql-saasfaprod1",
+    "host": "fa.ocs",
+    "siteNumber": "CX_1"
+  },
+  {
+    "name": "Navarino",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "navarino"
+  },
+  {
+    "name": "JS Global SharkNinja APAC",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "iaamtj",
+    "host": "fa.ocs",
+    "siteNumber": "CX_1"
+  },
+  {
+    "name": "MPC",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "iacaiz",
+    "host": "fa.ocs",
+    "siteNumber": "CX_1"
+  },
+  {
+    "name": "IGT",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "igtsolutions-iadriz",
+    "host": "fa.ocs",
+    "siteNumber": "CX_1"
+  },
+  {
+    "name": "Uber",
+    "ats": "oracle",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "iaziqy",
+    "host": "fa.ocs",
+    "siteNumber": "CX_1"
+  },
+  {
+    "name": "SIREOS",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "sireos-1729689904"
+  },
+  {
+    "name": "Suessa",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "suessa"
+  },
+  {
+    "name": "SYBO",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "sybo"
+  },
+  {
+    "name": "The MISSION Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "themissiongroup"
+  },
+  {
+    "name": "TM Forum",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "tmforum-1690453371"
+  },
+  {
+    "name": "Waters Corporation",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "tacareers-waters.icims.com"
+  },
+  {
+    "name": "Scale Virtually",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "scale-virtually"
+  },
+  {
+    "name": "Unobravo International",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "unobravointernational"
+  },
+  {
+    "name": "Fulfil.IO Inc.",
+    "ats": "recruitee",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "fulfilio"
+  },
+  {
+    "name": "InfoConsulting Group",
+    "ats": "recruitee",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "infoconsultinggroup"
+  },
+  {
+    "name": "Vitrolife Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "vitrolife"
+  },
+  {
+    "name": "Kuoni Tumlare",
+    "ats": "recruitee",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "kuonitumlare"
+  },
+  {
+    "name": "Marcus Evans",
+    "ats": "recruitee",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "marcusevanscareers"
+  },
+  {
+    "name": "WeBuyVintage",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "webuyvintage"
+  },
+  {
+    "name": "SPT Labtech",
+    "ats": "workable",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "spt-labtech"
+  },
+  {
+    "name": "Wowcher",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "wowcher-1676895404"
+  },
+  {
+    "name": "Toku Ltd",
+    "ats": "recruitee",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "toku"
+  },
+  {
+    "name": "RM Staffing B.V.",
+    "ats": "recruitee",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "rebootmonkey"
+  },
+  {
+    "name": "Adavo AB",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "adavoab"
+  },
+  {
+    "name": "A&O IT Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "aoitgroup-1719309706"
+  },
+  {
+    "name": "Brut India",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "brutindia"
+  },
+  {
+    "name": "Citation Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "citationgroup"
+  },
+  {
+    "name": "Clicks Talent",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "clickstalentbv-1749060007"
+  },
+  {
+    "name": "COINSCRAP FINANCE SL",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "coinscrap-1740146024"
+  },
+  {
+    "name": "Columbus",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "columbusglobal-1662045811"
+  },
+  {
+    "name": "Full Potential Solutions",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "fullpotentialsolutionslive-1746534510"
+  },
+  {
+    "name": "Gentoo Media",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "gentoomedia"
+  },
+  {
+    "name": "Hästens",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "hastensab"
+  },
+  {
+    "name": "House Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "hod-1737565813"
+  },
+  {
+    "name": "Hvilan utbildning AB",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "hvilanutbildningab"
+  },
+  {
+    "name": "Critical Start",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers-criticalstart.icims.com"
+  },
+  {
+    "name": "Ironhack",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "ironhackers"
+  },
+  {
+    "name": "Kare School",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "kareschool"
+  },
+  {
+    "name": "Keyrus Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "keyrusgroup"
+  },
+  {
+    "name": "M+C Saatchi Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "mcsaatchiltd"
+  },
+  {
+    "name": "Nomia",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "nomia-1748337075"
+  },
+  {
+    "name": "La Solive",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "nous-rejoindre-la-solive"
+  },
+  {
+    "name": "NOVENCO® Building & Industry A/S",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "novenco"
+  },
+  {
+    "name": "Onecom",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "onecom-1726827950"
+  },
+  {
+    "name": "Opt Digital",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "optdigital"
+  },
+  {
+    "name": "Pentland Brands",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "pentlandbrandsuk"
+  },
+  {
+    "name": "The Customization Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "picanova"
+  },
+  {
+    "name": "Q-Tech",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "qtech"
+  },
+  {
+    "name": "Qureos Inc",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "qureosinc"
+  },
+  {
+    "name": "Remote People",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "remotepeople"
+  },
+  {
+    "name": "RZ HR Studio",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "rzhrstudio"
+  },
+  {
+    "name": "Sage",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "sagepublishing"
+  },
+  {
+    "name": "SITEC Quality Group",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "sitecqualitygroup-1740063076"
+  },
+  {
+    "name": "SixSense Pte Ltd",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "sixsense"
+  },
+  {
+    "name": "Sophiesociety",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "sophiesociety-1744788360"
+  },
+  {
+    "name": "Sperton Global AS",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "sperton"
+  },
+  {
+    "name": "Teamcubate ApS",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "teamcubate"
+  },
+  {
+    "name": "Teampilot",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "teampilot-1737641916"
+  },
+  {
+    "name": "Topsales SRL",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "topsalessrl"
+  },
+  {
+    "name": "Unikraft",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "unikraftgmbh-1750170067"
+  },
+  {
+    "name": "Urban Ridge Supplies",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "urbanridgessupplies-1748849434"
+  },
+  {
+    "name": "VINCI Energies Oil & Gas",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "veog-1741097303"
+  },
+  {
+    "name": "Clear Sky touch",
+    "ats": "teamtailor",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "wetworldenergysolutions"
+  },
+  {
+    "name": "CapRelo",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers-caprelo.icims.com"
+  },
+  {
+    "name": "ConvergeOne",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers-convergeone.icims.com"
+  },
+  {
+    "name": "Docusign",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "hubcareers-docusign.icims.com"
+  },
+  {
+    "name": "Urban Outfitters, Inc.",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "hub-urbn.icims.com"
+  },
+  {
+    "name": "Wipfli",
+    "ats": "icims",
+    "industry": "tech",
+    "source": "discovered",
+    "token": "careers-wipfliindia.icims.com"
   }
 ]
