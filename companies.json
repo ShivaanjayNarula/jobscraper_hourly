@@ -124219,5 +124219,12 @@
     "source": "discovered",
     "token": "civilgrid",
     "lastIndiaAt": "2026-12-16T19:46:18.879Z"
+  },
+  {
+    "name": "microsoftcorporation",
+    "ats": "greenhouse",
+    "token": "microsoftcorporation",
+    "industry": "tech",
+    "source": "discovered"
   }
 ]
